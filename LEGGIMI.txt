@@ -1,0 +1,9 @@
+AMBIENT VOICE by MARTINVOLT - sito dell'app (collegamento Bluetooth)
+
+Come metterlo online (una volta sola, gratis, con GitHub Pages):
+1. Su github.com crea un nuovo repository pubblico, per esempio "ambient".
+2. Add file -> Upload files: carica TUTTI i file di questa cartella (index.html, sw.js, manifest.json, 3 icone).
+3. Settings -> Pages -> Source: "Deploy from a branch", Branch: main, cartella "/ (root)" -> Save.
+4. Dopo un minuto l'indirizzo e':  https://TUONOME.github.io/ambient/
+5. Sul telefono (Android, Chrome) apri l'indirizzo con internet acceso, poi menu -> "Installa app".
+   Da quel momento si apre anche senza internet.
